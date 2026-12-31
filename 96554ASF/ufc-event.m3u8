@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+http://line.tvdsz.cc/play/live.php?mac=A0:BB:3E:00:11:B6&stream=1141416&extension=m3u8
