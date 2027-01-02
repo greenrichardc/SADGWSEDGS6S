@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+http://pro.testbestrest.one/play/live.php?mac=00%3A1A%3A79%3AEC%3AA9%3A78&stream=1966344&extension=m3u8
